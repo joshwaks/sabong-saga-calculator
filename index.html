@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.coingecko.com; img-src 'self' data:; font-src 'self';">
+    <title>Sabong Saga Resource Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="container">
+        <h1>Sabong Saga Resource Calculator</h1>
+        <div class="description">
+            <p>Enter your resources and their values to calculate the total worth in RON.</p>
+            <p class="note">Select from predefined Sabong Saga resources (Essences, Corn, Shards, Cookies, Crystals, and more) or add custom resources.</p>
+        </div>
+        <div class="ron-price-container">
+            <p>Current RON Price: <span id="ron-price">Loading...</span></p>
+            <button id="refresh-price-btn" class="refresh-btn">Refresh Price</button>
+            
+            <div class="currency-toggle">
+                <label for="currency-selector">Currency:</label>
+                <select id="currency-selector">
+                    <option value="USD">USD</option>
+                    <option value="PHP">PHP</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="live-data-info" style="display: none;">
+            <p class="api-note">✅ Live Sabong Saga NFT data is automatically fetched from Moralis API every 5 minutes</p>
+        </div>
+
+        <div class="calculator">
+            <div class="resource-inputs" id="resource-inputs">
+                <!-- Initial resource input row -->
+                <div class="resource-row">
+                    <div class="resource-name-container">
+                        <select class="resource-select">
+                            <option value="">Select a resource...</option>
+                            <option value="custom">Custom Resource</option>
+                        </select>
+                        <input type="text" class="resource-name" placeholder="Resource name (e.g., Shards)">
+                    </div>
+                    <input type="number" class="resource-value" placeholder="Value per unit in RON" step="0.01" min="0">
+                    <input type="number" class="resource-quantity" placeholder="Quantity" min="0">
+                    <span class="resource-total">0.00 RON</span>
+                    <button class="remove-btn" title="Remove resource">X</button>
+                </div>
+            </div>
+
+            <button id="add-resource" class="add-btn">Add Another Resource</button>
+
+            <div class="results">
+                <div class="total-section">
+                    <h2>Total Value:</h2>
+                    <div id="grand-total" class="grand-total">0.00 RON</div>
+                    <div class="converted-value">
+                        <h3><span id="currency-label">USD</span> Value:</h3>
+                        <div id="converted-total" class="converted-total">$0.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <footer>
+            <p>Sabong Saga Resource Calculator - Calculate the total value of your resources in Ronin</p>
+            <p class="data-source">Price data provided by CoinGecko API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

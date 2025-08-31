@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Violet Essence",
+    "price": 0.007,
+    "currency": "RON",
+    "category": "Essences",
+    "usdPrice": "$0.00"
+  },
+  {
+    "name": "Red Essence",
+    "price": 0.0073,
+    "currency": "RON",
+    "category": "Essences",
+    "usdPrice": "$0.00"
+  },
+  {
+    "name": "Yellow Essence",
+    "price": 0.0073,
+    "currency": "RON",
+    "category": "Essences",
+    "usdPrice": "$0.00"
+  },
+  {
+    "name": "Blue Essence",
+    "price": 0.0073,
+    "currency": "RON",
+    "category": "Essences",
+    "usdPrice": "$0.00"
+  },
+  {
+    "name": "Green Essence",
+    "price": 0.008,
+    "currency": "RON",
+    "category": "Essences",
+    "usdPrice": "$0.00"
+  },
+  {
+    "name": "Black Essence",
+    "price": 0.009,
+    "currency": "RON",
+    "category": "Essences",
+    "usdPrice": "$0.00"
+  },
+  {
+    "name": "Orange Essence",
+    "price": 0.01,
+    "currency": "RON",
+    "category": "Essences",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Black Corn",
+    "price": 0.01,
+    "currency": "RON",
+    "category": "Corn",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Green Corn",
+    "price": 0.01,
+    "currency": "RON",
+    "category": "Corn",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Yellow Corn",
+    "price": 0.012,
+    "currency": "RON",
+    "category": "Corn",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Orange Corn",
+    "price": 0.012,
+    "currency": "RON",
+    "category": "Corn",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Blue Corn",
+    "price": 0.015,
+    "currency": "RON",
+    "category": "Corn",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Red Corn",
+    "price": 0.015,
+    "currency": "RON",
+    "category": "Corn",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Violet Corn",
+    "price": 0.015,
+    "currency": "RON",
+    "category": "Corn",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Aegis Shard",
+    "price": 0.025,
+    "currency": "RON",
+    "category": "Shards",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Vitalis Shard",
+    "price": 0.025,
+    "currency": "RON",
+    "category": "Shards",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Shade Shard",
+    "price": 0.028,
+    "currency": "RON",
+    "category": "Shards",
+    "usdPrice": "$0.01"
+  },
+  {
+    "name": "Surge Shard",
+    "price": 0.034,
+    "currency": "RON",
+    "category": "Shards",
+    "usdPrice": "$0.02"
+  },
+  {
+    "name": "Fervor Shard",
+    "price": 0.035,
+    "currency": "RON",
+    "category": "Shards",
+    "usdPrice": "$0.02"
+  },
+  {
+    "name": "Gale Shard",
+    "price": 0.045,
+    "currency": "RON",
+    "category": "Shards",
+    "usdPrice": "$0.02"
+  },
+  {
+    "name": "Savage Shard",
+    "price": 0.05,
+    "currency": "RON",
+    "category": "Shards",
+    "usdPrice": "$0.03"
+  },
+  {
+    "name": "Shiny Corn",
+    "price": 0.07,
+    "currency": "RON",
+    "category": "Special Corn",
+    "usdPrice": "$0.04"
+  },
+  {
+    "name": "Shiny Shard",
+    "price": 0.25,
+    "currency": "RON",
+    "category": "Special Shards",
+    "usdPrice": "$0.13"
+  },
+  {
+    "name": "Evasion Cookie",
+    "price": 0.40,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$0.21"
+  },
+  {
+    "name": "Red Crystal",
+    "price": 0.40,
+    "currency": "RON",
+    "category": "Crystals",
+    "usdPrice": "$0.21"
+  },
+  {
+    "name": "Ferocity Cookie",
+    "price": 0.50,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$0.26"
+  },
+  {
+    "name": "Cockrage Cookie",
+    "price": 0.50,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$0.26"
+  },
+  {
+    "name": "Vitality Cookie",
+    "price": 0.68,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$0.35"
+  },
+  {
+    "name": "Speed Cookie",
+    "price": 0.70,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$0.36"
+  },
+  {
+    "name": "Defense Cookie",
+    "price": 1.08,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$0.56"
+  },
+  {
+    "name": "Blue Crystal",
+    "price": 1.14,
+    "currency": "RON",
+    "category": "Crystals",
+    "usdPrice": "$0.59"
+  },
+  {
+    "name": "Attack Cookie",
+    "price": 1.18,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$0.61"
+  },
+  {
+    "name": "Ultimate Cookie",
+    "price": 7.78,
+    "currency": "RON",
+    "category": "Cookies",
+    "usdPrice": "$4.03"
+  },
+  {
+    "name": "Ambrosia",
+    "price": 8.70,
+    "currency": "RON",
+    "category": "Special Items",
+    "usdPrice": "$4.51"
+  }
+]
